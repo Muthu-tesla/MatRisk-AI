@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data and Outputs
+# We ignore the raw and processed data to avoid pushing large files to GitHub.
+# We will provide a sample or instruction in the README.
+data/raw/*.csv
+data/processed/*.csv
+data/outputs/*
+!data/outputs/.gitkeep
+
+# Models
+data/outputs/models/*.pkl
+
+# OS Generated
+.DS_Store
+Thumbs.db
